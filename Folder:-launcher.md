@@ -1,4 +1,3 @@
-# Folder: launcher
 This directory contains the needed files for BGArmor to run properly, including 
 configuration and paths for the launcher.
 
