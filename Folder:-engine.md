@@ -1,4 +1,3 @@
-# Folder: engine
 This directory is used to store the BGE/UPBGE runtime. You can basically copy 
 and paste the content of Blender/UPBGE installation folder into the specific 
 platform directory.
