@@ -1,3 +1,5 @@
+# Index
+
 - [Home](https://github.com/bgempire/bgarmor/wiki)
 - [Quickstart Guide](https://github.com/bgempire/bgarmor/wiki/Quickstart-Guide)
 - [Directories Structure](https://github.com/bgempire/bgarmor/wiki/Directories-Structure)
