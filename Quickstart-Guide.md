@@ -5,7 +5,7 @@ In order to use BGArmor, download the latest release of BGArmor from the
 [releases page](https://github.com/bgempire/bgarmor/releases). This release already contains the 
 launcher executables for both Windows and Linux and the needed directory structure for the development 
 pipeline. Extract this archive somewhere and rename its directory to any name you want. You may also 
-want to rename the `BGArmor` launcher executable.
+want to rename the `BGArmor` launcher executable (recommended: use your game name).
 
 ## Copy the needed files to BGArmor's directory
 Once you have the BGArmor's release extracted in a directory you need two main contents into this 
@@ -25,15 +25,9 @@ executable files to `data/Windows` and respectively the same for the Linux execu
 actually copy all the contents of the Blender/UPBGE directory, but the `blender` executable and the 
 directories `datafiles` and `scripts` from `engine/xxx/2.xx/` directory can be safely deleted.
 
-## Setup the paths and metadata
+## Setup the paths
 Once all the runtime files and game data were correctly put into their directories, you just need to 
 point to them on the configuration text files.
-
-### File: source/metadata.txt
-This file contains the encryption password for the game data file. When you run the `xxx-build-data.xx` 
-utility script it uses this password to generate the game data file, and when you run the BGArmor's launcher, 
-once the `source` directory is present, it converts the `source/metadata.txt` to `launcher/metadata.dat`,
-a encrypted version of this password for use in the release version of the game.
 
 ### File: launcher/config.json
 This file contains global game information valid for both Windows and Linux releases, such as main blend 
@@ -45,7 +39,7 @@ game's needs.
 ```json
 {
     "GameName" : "Example Game",
-    "Version" : "0.0.1",
+    "Version" : "0.0.2",
     "MainFile" : "Example Game.blend",
     "DataFile" : "./data.dat",
     "DataSource" : "./data",
@@ -88,28 +82,20 @@ PYTHON_EXECUTABLE='./engine/Linux/2.79/python/bin/python3.5m'
 
 ## Create a data.dat file and test run the launcher
 To test if the environment is correctly set up, try to create a `data.dat` file by running the shell script 
-`xxx-build-data.xx` (name and extension varies if you're in Windows or Linux). If a new `data.dat` shows up 
+`xxx-build-data.xxx` (name and extension varies if you're in Windows or Linux). If a new `data.dat` shows up 
 in the root directory after running the shell script, the Python path has been correctly set up and you can 
 run any other shell script without problems. Once the `data.dat` file is present, you may try to run the 
 BGArmor's launcher. If the game launches correctly, everything has been set up correctly. If anything do not 
 work as expected, review the settings regarding executable paths as explained above.
 
 **Note:** In Linux you may need to add the execution permission to all the shell scripts and related executables 
-mentioned above, as well as the `source/tools/Linux/7za` executable, the 7-Zip command line archiver used to 
-create the encrypted file.
+mentioned above.
 
 ## Releasing the game
 Once everything mentioned above is correctly set up you can proceed with the game development normally at the 
-`data` directory. Once you are ready to release the game to a specific platform, you need to follow these steps:
-
-- Create a `data.dat` file by using the `xxx-build-data.xx` utility script.
-- Copy the launcher executable, `data.dat` file, `engine` and `launcher` directories to a new folder.
-- Keep only the needed files for the desired platform (for example, delete the `Linux` directories on a Windows
-release and vice-versa).
-- Test the release with the given files.
+`data` directory. Once you are ready to release the game to a specific platform, you only need to run 
+`xxx-build-release.xxx` (name and extension varies if you're in Windows or Linux) and follow the instructions 
+shown. This script will generate automatically the selected releases on the `release` directory.
 
 If you need an example of how the release file structure looks, take a look at an 
 [example game release](https://github.com/bgempire/bgarmor/releases).
-
-**Note:** Make sure the `launcher/metadata.dat` is present, as it is needed for `data.dat` to be decrypted. An utility 
-script to automate this release process is in progress.
