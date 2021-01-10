@@ -12,12 +12,12 @@ Once you have the BGArmor's release extracted in a directory you need two main c
 directory: the game data into the `data` directory and the engine runtimes at `engine` directory.
 
 ### Game data
-First, delete the `Example Game.blend` file from the data directory. If you you already have and ongoing 
-project or are creating a new project from scratch, all you have to do is ensure that all your project 
-files (blends, textures, scripts, sounds and so on) are contained into the `data` directory. Your main 
-blend file (the one which your game is supposed to be launched from) is supposed to be at the root 
-directory of `data` and named according to your game's name (because this file name will be shown at 
-the runtime's titlebar).
+First delete all the files from the `data` directory, they are just for example. If you you already 
+have an ongoing project or are creating a new project from scratch, all you have to do is ensure that 
+all your project files (blends, textures, scripts, sounds and so on) are contained into the `data` 
+directory. Your main blend file (the one which your game is supposed to be launched from) is supposed 
+to be at the root directory of `data` and named according to your game's name (because this file name 
+will be shown at the runtime's titlebar).
 
 ### Engine runtimes
 Copy the engine runtimes to the respective directories at `engine`, that is, the BGE / UPBGE's Windows 
