@@ -1,12 +1,17 @@
 The utility scripts are batch/shell scripts that automate some common tasks related to 
 BGArmor, such as creating the encrypted `data.dat` file and setting executable icons. 
 Some scripts just invoke a Python script, so most of them will need the Python executable 
-set at `launcher/*/python_executable.txt` in order to run. Below there are some descriptions 
+set at `launcher/xxx/python_executable.txt` in order to run. Below there are some descriptions 
 about these scripts provided by BGArmor.
 
 ## win-build-data.bat / lin-build-data.sh
-This script will build an encrypted `data.dat` file using the `data` folder contents as source 
-and the `source/metadata.txt` as encryption password.
+This script will build an encrypted `data.dat` file using the `data` folder contents as source.
+
+## win-build-release.bat / lin-build-release.sh
+This script will generate releases for the available engine versions provided. With this script:
+- You can build the `data.dat` file before building the release.
+- You can select the wanted targets (or all) as release targets.
+- You can compress all the release targets.
 
 ## win-set-icons.bat
 This script will set the BGArmor's launcher and blenderplayer executable icons using the 
