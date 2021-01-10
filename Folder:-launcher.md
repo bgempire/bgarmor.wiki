@@ -3,13 +3,10 @@ configuration and paths for the launcher.
 
 ## File: launcher/launcher.py
 Main script file that runs all BGArmor's logic. The file 
-`launcher/launcher.py` is a minified version of `source/launcher.py`, and any 
+`launcher/launcher.py` is a minified version of `source/launcher.py` (available 
+only on [Github's repository](https://github.com/bgempire/bgarmor)), and any 
 of these files will work the same (although the release version of BGArmor 
 only contains the minified version).
-
-## File: launcher/metadata.dat
-Contains the encrypted password to decompress `data.dat`. It is automatically 
-generated at game start as long as the file `source/metadata.txt` exists.
 
 ## File: launcher/config.json
 Contains settings regarding the general release, independent of platform.
