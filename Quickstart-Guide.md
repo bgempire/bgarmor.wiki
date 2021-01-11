@@ -21,7 +21,7 @@ will be shown at the runtime's titlebar).
 
 ### Engine runtimes
 Copy the engine runtimes to the respective directories at `engine`, that is, the BGE / UPBGE's Windows 
-executable files to `data/Windows` and respectively the same for the Linux executable files. You can 
+executable files to `engine/Windows` and respectively the same for the Linux executable files. You can 
 actually copy all the contents of the Blender/UPBGE directory, but the `blender` executable and the 
 directories `datafiles` and `scripts` from `engine/xxx/2.xx/` directory can be safely deleted.
 
