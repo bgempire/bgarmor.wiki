@@ -1,4 +1,6 @@
-This guide will help you to quickly setup BGArmor into your BGE/UPBGE project without much hassle.
+This guide will help you to quickly setup BGArmor into your BGE/UPBGE project without much hassle. 
+There's also a [video](https://www.youtube.com/watch?v=09FAA7xKrok) which presents the main features 
+of BGArmor.
 
 ## Download the latest release
 In order to use BGArmor, download the latest release of BGArmor from the 
@@ -21,7 +23,7 @@ will be shown at the runtime's titlebar).
 
 ### Engine runtimes
 Copy the engine runtimes to the respective directories at `engine`, that is, the BGE / UPBGE's Windows 
-executable files to `engine/Windows` and respectively the same for the Linux executable files. You can 
+executable files to `engine/Windows32` / `engine/Windows64` and respectively the same for the Linux executable files. You can 
 actually copy all the contents of the Blender/UPBGE directory, but the `blender` executable and the 
 directories `datafiles` and `scripts` from `engine/xxx/2.xx/` directory can be safely deleted.
 
@@ -59,10 +61,10 @@ for other tasks (such as icon changing).
 Keep in mind that `ENGINE_EXECUTABLE` is a relative path from BGArmor's root folder.
 
 ```python
-ENGINE_EXECUTABLE="./engine/Windows/blenderplayer.exe"
-```
-```python
-ENGINE_EXECUTABLE='./engine/Linux/blenderplayer'
+ENGINE_EXECUTABLE="./engine/Windows32/blenderplayer.exe"
+ENGINE_EXECUTABLE="./engine/Windows64/blenderplayer.exe"
+ENGINE_EXECUTABLE='./engine/Linux32/blenderplayer'
+ENGINE_EXECUTABLE='./engine/Linux64/blenderplayer'
 ```
 
 ### File: launcher/xxx/python_executable.txt
@@ -74,10 +76,10 @@ they actually run Python scripts.
 Keep in mind that `PYTHON_EXECUTABLE` is a relative path from BGArmor's root folder.
 
 ```python
-PYTHON_EXECUTABLE="./engine/Windows/2.79/python/bin/python.exe"
-```
-```python
-PYTHON_EXECUTABLE='./engine/Linux/2.79/python/bin/python3.5m'
+PYTHON_EXECUTABLE="./engine/Windows32/2.79/python/bin/python.exe"
+PYTHON_EXECUTABLE="./engine/Windows64/2.79/python/bin/python.exe"
+PYTHON_EXECUTABLE='./engine/Linux32/2.79/python/bin/python3.5m'
+PYTHON_EXECUTABLE='./engine/Linux64/2.79/python/bin/python3.5m'
 ```
 
 ## Create a data.dat file and test run the launcher
