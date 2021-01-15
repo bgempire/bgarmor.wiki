@@ -2,45 +2,45 @@ This directory is used to store the BGE/UPBGE runtime. You can basically copy
 and paste the content of Blender/UPBGE installation folder into the specific 
 platform directory.
 
-## Folder: engine/Windows
+## Folder: engine/Windows32 and engine/Windows64
 Should contain the engine runtime files for the Windows platform. Some engine 
 files are not needed in the final release of the game, so you can delete these 
 files. Below there is a relation of the NEEDED files for the engine to run 
 properly on Windows:
 
 ```
-engine/Windows/2.xx/python/*
-engine/Windows/blenderplayer.exe
-engine/Windows/OpenAL32.dll
-engine/Windows/OpenColorIO.dll
-engine/Windows/SDL2.dll
-engine/Windows/avcodec-57.dll
-engine/Windows/avdevice-57.dll
-engine/Windows/avformat-57.dll
-engine/Windows/avutil-55.dll
-engine/Windows/libsndfile-1.dll
-engine/Windows/pthreadVC2.dll
-engine/Windows/python35.dll
-engine/Windows/swresample-2.dll
-engine/Windows/swscale-4.dll
+engine/WindowsXX/2.xx/python/*
+engine/WindowsXX/blenderplayer.exe
+engine/WindowsXX/OpenAL32.dll
+engine/WindowsXX/OpenColorIO.dll
+engine/WindowsXX/SDL2.dll
+engine/WindowsXX/avcodec-57.dll
+engine/WindowsXX/avdevice-57.dll
+engine/WindowsXX/avformat-57.dll
+engine/WindowsXX/avutil-55.dll
+engine/WindowsXX/libsndfile-1.dll
+engine/WindowsXX/pthreadVC2.dll
+engine/WindowsXX/python35.dll
+engine/WindowsXX/swresample-2.dll
+engine/WindowsXX/swscale-4.dll
 ```
 
-Although all the files inside `engine/Windows/2.xx/python/` directory are 
-needed, you can safely delete the `engine/Windows/2.xx/python/lib/test/` 
+Although all the files inside `engine/WindowsXX/2.xx/python/` directory are 
+needed, you can safely delete the `engine/WindowsXX/2.xx/python/lib/test/` 
 directory in order to save some additional megabytes. All other files CAN be 
-safely deleted (including `engine/Windows/blender.exe` executable, 
-`engine/Windows/2.xx/datafiles/` and `engine/Windows/2.xx/scripts/` folders).
+safely deleted (including `engine/WindowsXX/blender.exe` executable, 
+`engine/WindowsXX/2.xx/datafiles/` and `engine/WindowsXX/2.xx/scripts/` folders).
 
-## Folder: engine/Linux
+## Folder: engine/Linux32 and engine/Linux64
 Should contain the engine runtime files for the Linux platform. Some engine 
 files are not needed in the final release of the game, so you can delete these 
 files. Below there is a relation of the NEEDED files for the engine to run 
 properly on Linux:
 
 ```
-engine/Linux/2.xx/python/*
-engine/Linux/blenderplayer*
+engine/LinuxXX/2.xx/python/*
+engine/LinuxXX/blenderplayer*
 ```
 
 Some files and directories can be safely deleted as mentioned on the
-[engine/Windows](#folder-enginewindows) section above.
+[Windows section](#folder-enginewindows32-and-enginewindows64) section above.
