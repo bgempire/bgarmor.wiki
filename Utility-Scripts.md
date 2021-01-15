@@ -12,6 +12,7 @@ This script will generate releases for the available engine versions provided. W
 - You can build the `data.dat` file before building the release.
 - You can select the wanted targets (or all) as release targets.
 - You can compress all the release targets.
+
 **Note:** Targets will only be available if the respective paths on `launcher` folder are set correctly.
 
 ## win-set-icons.bat
