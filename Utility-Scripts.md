@@ -26,7 +26,7 @@ the GCC compiler. You need to install the GCC compiler in order to run this scri
 
 **Note:** This script is not available in release versions of BGArmor, only in the source repository.
 
-## win-minify-launcher.bat / lin-build-launcher.sh
+## win-minify-launcher.bat / lin-minify-launcher.sh
 This script will minify and obfuscate the launcher script at `source/launcher.py` to 
 `launcher/launcher.py` using the thirdy party pyminifier module.
 
