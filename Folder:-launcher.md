@@ -21,9 +21,15 @@ Contains settings regarding the general release, independent of platform.
     data file.
 - `"DataSource"`: String containing the relative path to the game source 
     directory. It's used to create the encrypted data file.
+- `"DataChunkSize"`: Integer representing the size (in MB) of the memory buffer 
+    to build and decompress the `data.dat`. Lower values avoid memory errors 
+    when building and decompressing the `data.dat` on low memory computers.
 - `"Persistent"`: List containing strings with file name patterns. Files that 
     match these patterns will be kept after the launcher is finished. Use 
     this to keep save games and settings of your game.
+- `"Ignore"`: List containing strings with file name patterns. Files that 
+    match these patterns will be ignored when building `data.dat`. Useful 
+    to avoid adding `.pyc` files and `.blend1` backups to `data.dat`.
 
 ## File: launcher/*/python_executable.txt
 Contains Python executable path for the specified platform. The path is 
