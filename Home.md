@@ -1,3 +1,4 @@
-Welcome to the BGArmor wiki! If you're new to BGArmor, take a look at the 
-[Quickstart Guide](https://github.com/bgempire/bgarmor/wiki/Quickstart-Guide)
-and start using BGArmor in your project right now.
+# [Manual](https://bgempire.github.io/bgarmor/)
+The manual has been moved to [bgempire.github.io/bgarmor](https://bgempire.github.io/bgarmor/).
+
+Nice reading! 😉
